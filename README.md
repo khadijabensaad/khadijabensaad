@@ -120,18 +120,6 @@ export default khadija;
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=khadijabensaad&hide_border=true&background=0D0B10&ring=F27A9B&fire=D9A0A9&currStreakLabel=F27A9B&sideLabels=EADDE2&dates=9B8790&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=khadijabensaad&bg_color=0D0B10&color=EADDE2&line=F27A9B&point=D9A0A9&area=true&hide_border=true" width="98%" alt="Contribution activity graph"/>
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/khadijabensaad/khadijabensaad/output/github-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
-
-</div>
-
 ---
 
 <div align="center">
